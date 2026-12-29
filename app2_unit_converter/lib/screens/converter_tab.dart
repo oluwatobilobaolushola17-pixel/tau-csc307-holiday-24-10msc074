@@ -30,9 +30,14 @@ class _ConverterTabState extends State<ConverterTab>
     super.dispose();
   }
 
-  String get result {
+  String get result{
+    if (input.text.isEmpty) return 'Enter a value';
     final v = double.tryParse(input.text);
-    if (v == null) return '—';
+    if (v == null) return 'Numbers only';
+    if (category != 'Temperature' && v < 0) {
+      return 'Cannot be negative';
+    }
+
     double out;
     if (category == 'Temperature') {
       final c = from == '°F'
