@@ -1,20 +1,10 @@
-# app2_unit_converter
+# TAU-CSC 307 Holiday Practical
 
-Unit Converter and CGPA Calculator app
+- Name: YOUR FULL NAME
+- Matric No: 24-10msc074
+- Flutter version: YOUR VERSION
 
-## Getting Started
+## App 2: Smart Unit & CGPA Calculator
+![Converter](app2_unit_converter/screenshots/converter.jpeg)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-![Converter](screenshots/converter.png)
-
-![CGPA](screenshots/cgpa.png)
+![CGPA](app2_unit_converter/screenshots/cgpa.jpeg)
