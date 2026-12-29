@@ -4,7 +4,7 @@
 - Matric No: 24-10msc074
 - Flutter version: flutter 3.50.1
 
-## App 2: Smart Unit & CGPA Calculator
-![Converter](app2_unit_converter/screenshots/converter.jpeg)
+## App 1: Student Digital ID & Profile Card
+![Light mode](app1_profile_card/screenshots/light%20mode.jpeg)
 
-![CGPA](app2_unit_converter/screenshots/cgpa.jpeg)
+![Dark mode](app1_profile_card/screenshots/dark%20mode.jpeg)
