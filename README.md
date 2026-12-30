@@ -4,7 +4,7 @@
 - Matric No: 24-10msc074
 - Flutter version: flutter 3.50.1
 
-## App 1: Student Digital ID & Profile Card
-![Light mode](app1_profile_card/screenshots/light%20mode.jpeg)
+## App 3: Personal Expense & Budget Tracker
+![Home](app3_expense_tracker/screenshots/home.png)
 
-![Dark mode](app1_profile_card/screenshots/dark%20mode.jpeg)
+![Add](app3_expense_tracker/screenshots/add.png)
