@@ -26,7 +26,7 @@ class ProfileScreen extends StatelessWidget {
                 children: [
                   const CircleAvatar(
                     radius: 56,
-                    child: Text('ogit', style: TextStyle(fontSize: 48)),
+                    child: Text('git', style: TextStyle(fontSize: 48)),
                   ),
                   const SizedBox(height: 12),
                   Text('Olushola Olwatobiloba favour', style: text.headlineSmall),
